@@ -27,6 +27,7 @@ const lucideFile = {
   sync: "arrow-left-right",
   power: "power",
   convert: "refresh-cw",
+  learn: "graduation-cap",
 };
 const GLYPH = "#0a0a12";
 

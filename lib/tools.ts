@@ -1,6 +1,6 @@
 export type Platform = "Windows" | "Android" | "Raspberry Pi" | "Web";
 
-export type ToolIconName = "download" | "slides" | "wave" | "eye" | "sync" | "power" | "book" | "convert";
+export type ToolIconName = "download" | "slides" | "wave" | "eye" | "sync" | "power" | "book" | "convert" | "learn";
 
 export type Download = {
   label: string;
@@ -31,6 +31,26 @@ export type Tool = {
 // Newest first. To publish a tool, add it here: the home page and /tools both read this list.
 export const tools: Tool[] = [
   {
+    slug: "biblion",
+    name: "Biblion",
+    tagline: "Learn New Testament Greek, in Romanian.",
+    description:
+      "Go from the alphabet to reading the Greek New Testament directly: 65 short lessons in Romanian with ~850 exercises, Erasmian pronunciation with audio, spaced-repetition vocabulary and tap-any-word reading of the whole NT. Fully offline, no account, no ads, no permissions.",
+    version: "1.0.0",
+    icon: "learn",
+    accent: ["#ffb547", "#4cc9ff"],
+    tags: ["greek", "bible", "learn", "koine"],
+    repoUrl: "https://github.com/papura-octavian/Biblion",
+    isNew: true,
+    downloads: [
+      {
+        label: "App for Android",
+        platform: "Android",
+        url: "https://github.com/papura-octavian/Biblion/releases/download/v1.0.0/Biblion-v1.0.0.apk",
+      },
+    ],
+  },
+  {
     slug: "ultimate-convertor",
     name: "Ultimate Convertor",
     tagline: "Convert images, video, audio and data in one drop.",
@@ -41,7 +61,6 @@ export const tools: Tool[] = [
     accent: ["#3ee8b5", "#8b7bff"],
     tags: ["convert", "images", "video", "audio", "pdf"],
     repoUrl: "https://github.com/papura-octavian/Ultimate-Convertor",
-    isNew: true,
     downloads: [
       {
         label: "Windows installer",
