@@ -36,7 +36,7 @@ export const tools: Tool[] = [
     tagline: "Learn New Testament Greek, in Romanian.",
     description:
       "Go from the alphabet to reading the Greek New Testament directly: 65 short lessons in Romanian with ~850 exercises, Erasmian pronunciation with audio, spaced-repetition vocabulary and tap-any-word reading of the whole NT. Fully offline, no account, no ads, no permissions.",
-    version: "1.0.0",
+    version: "1.1.0",
     icon: "learn",
     accent: ["#ffb547", "#4cc9ff"],
     tags: ["greek", "bible", "learn", "koine"],
@@ -46,7 +46,7 @@ export const tools: Tool[] = [
       {
         label: "App for Android",
         platform: "Android",
-        url: "https://github.com/papura-octavian/Biblion/releases/download/v1.0.0/Biblion-v1.0.0.apk",
+        url: "https://github.com/papura-octavian/Biblion/releases/latest/download/Biblion.apk",
       },
     ],
   },
