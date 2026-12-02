@@ -57,7 +57,7 @@ export default function ToolCard({ tool }: { tool: Tool }) {
               </span>
             )}
           </div>
-          <p className="font-mono text-xs text-white/40 mt-1">{tool.version ? `v${tool.version}` : "web app"}</p>
+          <p className="font-mono text-xs text-white/40 mt-1">{tool.latestRelease ? "latest release" : tool.version ? `v${tool.version}` : "web app"}</p>
         </div>
       </div>
 

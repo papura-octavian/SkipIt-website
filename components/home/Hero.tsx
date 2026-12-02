@@ -77,7 +77,7 @@ export default function Hero() {
               <span className="inline-flex items-center gap-1 rounded-full bg-gradient-to-r from-cyan to-pink px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#0a0a12]">
                 <Sparkles className="w-3 h-3" /> New
               </span>
-              {latest.name} v{latest.version} is out
+              {latest.name}{latest.version && !latest.latestRelease ? ` v${latest.version}` : ""} is out
               <ArrowRight className="w-3.5 h-3.5 transition-transform group-hover:translate-x-0.5" />
             </Link>
           </motion.div>

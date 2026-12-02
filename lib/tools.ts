@@ -16,6 +16,8 @@ export type Tool = {
   description: string;
   /** Release version; omitted for web apps, which are always up to date. */
   version?: string;
+  /** Downloads point at GitHub's releases/latest, so the card says "latest release" instead of a version. */
+  latestRelease?: boolean;
   icon: ToolIconName;
   /** Gradient used for the tool's icon tile. */
   accent: [string, string];
@@ -36,7 +38,7 @@ export const tools: Tool[] = [
     tagline: "Learn New Testament Greek, in Romanian.",
     description:
       "Go from the alphabet to reading the Greek New Testament directly: 65 short lessons in Romanian with ~850 exercises, Erasmian pronunciation with audio, spaced-repetition vocabulary and tap-any-word reading of the whole NT. Fully offline, no account, no ads, no permissions.",
-    version: "1.1.0",
+    latestRelease: true,
     icon: "learn",
     accent: ["#ffb547", "#4cc9ff"],
     tags: ["greek", "bible", "learn", "koine"],
