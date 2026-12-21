@@ -212,7 +212,7 @@ export const tools: Tool[] = [
     tagline: "Save playlists and long videos.",
     description:
       "Download playlists, long videos, or full matches as MP3 or MP4, without limits. Batch from a text file, and it keeps itself working: yt-dlp updates on its own.",
-    version: "0.2.0",
+    version: "0.3.0",
     icon: "download",
     accent: ["#4cc9ff", "#3ee8b5"],
     tags: ["video", "audio", "offline"],
@@ -221,7 +221,7 @@ export const tools: Tool[] = [
       {
         label: "Windows installer",
         platform: "Windows",
-        url: "https://github.com/papura-octavian/Media-Saver/releases/download/v0.2.0/Media.Saver-Setup-0.2.0.exe",
+        url: "https://github.com/papura-octavian/Media-Saver/releases/download/v0.3.0/Media.Saver-Setup-0.3.0.exe",
       },
     ],
   },
