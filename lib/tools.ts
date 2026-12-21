@@ -155,7 +155,7 @@ export const tools: Tool[] = [
     tagline: "Open HEIC, AVIF, HEVC and 25+ formats.",
     description:
       "Universal media viewer that opens HEIC, AVIF, TIFF, HEVC and 25+ other formats without any system codecs. Arrow keys flip photos instantly, and videos in unusual containers play in seconds.",
-    version: "1.1.0",
+    version: "1.2.0",
     icon: "eye",
     accent: ["#8b7bff", "#ff4fb0"],
     tags: ["images", "video", "viewer"],
@@ -164,7 +164,7 @@ export const tools: Tool[] = [
       {
         label: "Windows installer",
         platform: "Windows",
-        url: "https://github.com/papura-octavian/OmniView/releases/download/v1.1.0/OmniView.Setup.1.1.0.exe",
+        url: "https://github.com/papura-octavian/OmniView/releases/download/v1.2.0/OmniView.Setup.1.2.0.exe",
       },
     ],
   },
