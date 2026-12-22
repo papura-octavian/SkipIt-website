@@ -57,8 +57,8 @@ export const tools: Tool[] = [
     name: "Ultimate Convertor",
     tagline: "Convert images, video, audio and data in one drop.",
     description:
-      "Drop files or whole folders and convert them all at once: HEIC, AVIF, WebP, PNG, MP4, MKV, GIF, MP3, FLAC, JSON, CSV and more, or many images into one PDF. A Rust engine works on every core and remuxes video in seconds. Units, numbers and colors too.",
-    version: "1.0.0",
+      "Convert images, video, audio and data files from the right-click menu or by drag and drop.",
+    version: "1.1.0",
     icon: "convert",
     accent: ["#3ee8b5", "#8b7bff"],
     tags: ["convert", "images", "video", "audio", "pdf"],
@@ -67,7 +67,7 @@ export const tools: Tool[] = [
       {
         label: "Windows installer",
         platform: "Windows",
-        url: "https://github.com/papura-octavian/Ultimate-Convertor/releases/download/v1.0.0/UltimateConvertor-Setup-1.0.0.exe",
+        url: "https://github.com/papura-octavian/Ultimate-Convertor/releases/download/v1.1.0/UltimateConvertor-Setup-1.1.0.exe",
       },
     ],
   },
