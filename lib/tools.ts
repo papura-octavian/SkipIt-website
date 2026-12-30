@@ -173,8 +173,8 @@ export const tools: Tool[] = [
     name: "PitchChanger",
     tagline: "Shift pitch by ±24 semitones, boost quiet tracks.",
     description:
-      "Shift the pitch of audio and video files by up to ±24 semitones with drag-and-drop. Turn up quiet backing tracks or auto-normalize them, without clipping.",
-    version: "1.3.1",
+      "Shift the pitch of audio and video files by up to ±24 semitones with drag-and-drop. Turn up quiet backing tracks without clipping. You get back the format you put in, so videos keep their picture.",
+    version: "1.4.0",
     icon: "wave",
     accent: ["#ff4fb0", "#ff9a5c"],
     tags: ["audio", "video", "pitch", "volume"],
@@ -183,7 +183,7 @@ export const tools: Tool[] = [
       {
         label: "Windows installer",
         platform: "Windows",
-        url: "https://github.com/papura-octavian/Pitch_changher/releases/download/v1.3.1/PitchShifter-Setup-1.3.1.exe",
+        url: "https://github.com/papura-octavian/Pitch_changher/releases/download/v1.4.0/PitchShifter-Setup-1.4.0.exe",
       },
     ],
   },
