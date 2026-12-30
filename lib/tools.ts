@@ -193,7 +193,7 @@ export const tools: Tool[] = [
     tagline: "Lyrics to PowerPoint in one click.",
     description:
       "Turn song lyrics into ready-to-present PowerPoint slides. Mark verses, choruses, bridge and coda, set the singing order, and the chorus repeats where it should.",
-    version: "1.3.0",
+    version: "1.4.0",
     icon: "slides",
     accent: ["#ffb547", "#ff4fb0"],
     tags: ["lyrics", "powerpoint", "slides", "chorus"],
@@ -202,7 +202,7 @@ export const tools: Tool[] = [
       {
         label: "Windows installer",
         platform: "Windows",
-        url: "https://github.com/papura-octavian/Vers2Go/releases/download/v1.3.0/Vers2Go-Setup-1.3.0.exe",
+        url: "https://github.com/papura-octavian/Vers2Go/releases/download/v1.4.0/Vers2Go-Setup-1.4.0.exe",
       },
     ],
   },
